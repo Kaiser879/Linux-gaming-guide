@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2)linux fundamentals new additon/3)Services and Daemon.md",
+                "file": "5)Tweaks and Extras/4)Tweaks and Extras.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3)Services and Daemon"
+              "title": "4)Tweaks and Extras"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -186,11 +188,12 @@
   },
   "active": "aa54f680de132498",
   "lastOpenFiles": [
+    "5)Tweaks and Extras/4)Tweaks and Extras.md~",
+    "2)linux fundamentals new additon/3)Services and Daemon.md",
     "5)Tweaks and Extras/4)Tweaks and Extras.md",
     "4)Setting up games/3) Running Non Steam games through lutris.md",
     "4)Setting up games/2)Running games on steam.md",
     "4)Setting up games/1)Setting up essential gaming packages.md",
-    "2)linux fundamentals new additon/3)Services and Daemon.md",
     "3)Understanding permissions,Installing drivers and setting up steam/1)Understanding permissions.md",
     "1)First boot and linux basics/First boot and linux basics and base setup.md",
     "-compiled pdfs/linux_1.pdf",

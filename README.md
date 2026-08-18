@@ -144,3 +144,20 @@
 #### 11.5.1 Game Info Tab
 #### 11.5.2 Game Options Tab
 #### 11.5.3 Runner Options Tab
+
+---
+
+## 12. Tweaks and Extras
+
+### 12.1 Custom Proton Builds
+#### 12.1.1 Proton-GE
+#### 12.1.2 Proton-CachyOS
+#### 12.1.3 Proton-EM
+
+### 12.2 General Tweaks
+
+### 12.3 Prime Render Offload
+
+### 12.4 GameScope
+
+### 12.5 MangoHud
