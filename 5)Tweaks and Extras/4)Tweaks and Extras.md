@@ -1,41 +1,45 @@
-## Understanding Wine/Proton and Manually Creating a wine prefix
-- As covered in section 9.2 Proton/wine is a compatblity layer for windows games on linux. 
-- A WINE prefix is a folder that contains all of the WINE configurations as well as all of the Windows pieces that WINE uses for compatibility, including libraries and a registry.
-- Think of it as a directory we create to simulate windows environment for windows apps to function though Wine.
+# Tweaks and Extras
 
-#### how to create a wine prefix
-- for example Lets say i have a app called "Winapp" and i want to create a wine prefix for it and run it without using any external launcher .
-- ```bash
-WINEPREFIX=$HOME/prefixes/Winapp wineboot //We use this command to create a wineprefix and initialize it 
-```
-- This command tells wine to use $HOME/prefixes/Winapp as the windows installation directory while "wineboot" wineboot initialises wine inside that directory 
+## Different custom Proton and their versions
 
+There are multiple custom Proton versions forked from the original Valve
+Proton. Some of the popular ones are GE-Proton, Proton-CachyOS, and Proton-EM.
 
-#### how to configure the wine prefix 
-- To configure the wine prefix and change some settings we use command 
-- ```bash
-  
-  ```
+### Proton-GE
 
+GE-Proton is a Proton fork by a developer named GloriousEggroll; it is a
+custom build upon the latest bleeding-edge Proton Experimental.
 
-## Difference between Multiple proton versions 
+Things it contains that Valve's Proton currently does not (from the GE-Proton
+GitHub):
 
-## General tweaks 
+1. Additional media foundation patches for better video playback support
+2. AMD FSR patches added directly to fullscreen hack that can be toggled with
+   `WINE_FULLSCREEN_FSR=1`
+3. NVIDIA CUDA support for PhysX and NVAPI
+4. Raw input mouse support
+5. 'protonfixes' system -- this is an automated system that applies per-game
+   fixes (such as winetricks changes, environment variables, Easy Anti-Cheat
+   workarounds, overrides, etc.)
+6. Various upstream Wine patches backported
+7. Various wine-staging patches applied as they become needed
+8. NTSync enablement if the kernel supports it.
+
+Repository: <https://github.com/gloriouseggroll/proton-ge-custom>
+
+### Proton-CachyOS
+Proton-CachyOS is a Proton fork by the CachyOS team; it often incorporates
+GE changes with additional performance optimizations.
+
+### Proton-EM
+Proton-EM stays closer to upstream with fresh components than Proton-GE,
+which has game-specific patches.
+
+For most users, Proton-GE and Valve's Proton are the recommended Proton
+builds.
+
+## General tweaks
 
 ## Prime-render-offload
 
 ## Game-scope
-
-## Mango-HUD
-
-## Environment Variables
-
-## Win 32
-
-
-## Better Power profile management with TLP
-
-## How to Disable Cpu boost
-
-##
-
