@@ -17,8 +17,8 @@ on CachyOS and the Arch Linux ecosystem.
 | Section | Topics |
 | --- | --- |
 | [First boot and Linux basics](1%29First%20boot%20and%20linux%20basics/) | Getting started and becoming comfortable with Linux |
-| [Linux fundamentals](2%29linux%20fundamentals%20new%20additon/) | Filesystems, terminal use, and package management |
-| [Permissions, drivers, and Steam](3%29Understanding%20permissions%2CInstalling%20drivers%20and%20setting%20up%20steam/) | Permissions, GPU drivers, and the gaming environment |
+| [Linux fundamentals](2%29linux%20fundamentals%20new%20additon/) | Shells, environment variables, services and daemons |
+| [Permissions, drivers, and Steam](3%29Understanding%20permissions%2CInstalling%20drivers%20and%20setting%20up%20steam/) | Permissions and GPU drivers |
 | [Setting up games](4%29Setting%20up%20games/) | Steam, Proton, and Lutris |
 | [Tweaks and extras](5%29Tweaks%20and%20Extras/) | Compatibility tools, overlays, and tuning |
 
